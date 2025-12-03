@@ -1,0 +1,11 @@
+{
+  "name": "cheeseburger",
+  "version": "1.0.0",
+  "description": "Cheeseburger test suite",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
