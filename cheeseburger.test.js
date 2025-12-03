@@ -20,4 +20,12 @@ describe('Cheeseburger', () => {
     const ingredients = ['bun', 'patty', 'cheese', 'lettuce', 'tomato', 'onion', 'pickles'];
     expect(ingredients.length).toBe(7);
   });
+
+  it('should not be a cheeseburger without cheese', () => {
+    const isCheeseburger = (burger) => burger.patty && burger.cheese;
+    const plainBurger = { patty: true, cheese: false };
+    const cheeseBurger = { patty: true, cheese: true };
+    expect(isCheeseburger(plainBurger)).toBe(false);
+    expect(isCheeseburger(cheeseBurger)).toBe(true);
+  });
 });
